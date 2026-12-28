@@ -1,5 +1,7 @@
 # TP-Link Easy Smart backend
 
+For the TL-SG1024DE v2, see the [optional legacy driver](tplink-v2.md). This page describes the standard driver.
+
 > **A starting point.** It runs on one TL-SG108PE v2 (firmware 1.0.1 Build 20211021), adopted by a UDM Pro SE on Network
 > 11.1, where everything it sets and the undo are proven on an unused port ("Proven, and not"). Start in dry run.
 

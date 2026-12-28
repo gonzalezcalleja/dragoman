@@ -27,7 +27,7 @@ your UniFi gear.
 | **MikroTik**, RouterOS 7 | **Working** | Starting point | Showing: real CRS304, CRS305, CRS309 and CRS326. Changing: a virtual switch only | [routeros](docs/routeros.md) |
 | **MikroTik**, SwOS Lite | Starting point | Starting point | One real CSS610; changes on an unused port | [swos](docs/swos.md) |
 | **MikroTik**, full SwOS (CRS3xx, CSS3xx) | Starting point | Starting point | One real CRS328-24P-4S+ on a UCG Fiber; changes on ports in use | [swos_full](docs/swos_full.md) |
-| **TP-Link** Easy Smart | Starting point | Starting point | One real TL-SG108PE; changes on an unused port | [tplink](docs/tplink.md) |
+| **TP-Link** Easy Smart | Starting point | Starting point | TL-SG108PE and [TL-SG1024DE v2](docs/tplink-v2.md) with an opt-in driver for the latter | [tplink](docs/tplink.md) |
 | **Juniper** EX and QFX (ELS) | Starting point | Starting point | A virtual switch only | [junos](docs/junos.md) |
 | **Brocade, Ruckus** ICX | **Working** | Starting point | Showing: a real ICX7250. Changing: a simulated switch only, no report yet | [fastiron](docs/fastiron.md) |
 | **RTLPlayground** (RTL8372/RTL8373) | Starting point | Starting point | Showing: two real POE-2G040210GSM (PoE needs PR #1116). Changing: mock only | [rtlplayground](docs/rtlplayground.md) |

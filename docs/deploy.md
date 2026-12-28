@@ -216,6 +216,15 @@ the two differ or when the code reads a variable that is not in it.
 | `SWOS_PROTECT` | unset | swos, swos_full | Ports the agent must never change, e.g. `3,5-7`: a config that would change anything on one is refused whole (`docs/swos.md`, "Where the agent may run"; `docs/swos_full.md`, "Changing the switch"). |
 | `SWOS_POE_BUDGET` | `0` | swos_full | The switch's PoE budget in watts, from its data sheet (450 on a CRS328-24P-4S+), which shows PoE in the controller; `0` leaves PoE out. |
 | `SWOS_SHOW_VLANS` | `0` | swos_full | `1` tells the controller that the switch has VLANs, so its record can hold the VLANs of each port. A VLAN changed there is only logged, unless `SWOS_APPLY=1`, which always tells it. |
+| `TPLINK_DRIVER` | `standard` | tplink | Select the legacy TL-SG1024DE v2 driver. |
+| `TPLINK_LOGIN_FILE` | unset | tplink | Two lines, user then password. Replaces both login variables. |
+| `TPLINK_PEER` | unset | tplink | Optional SNMPv3 peer of the legacy switch uplink. |
+| `TPLINK_PEER_INDEX` | unset | tplink | Peer interface index. |
+| `TPLINK_PEER_NAME` | unset | tplink | Exact peer ifName, checked at each read. |
+| `TPLINK_PEER_ALIAS` | unset | tplink | Optional expected peer ifAlias. |
+| `TPLINK_TRAFFIC_ESTIMATE` | `0` | tplink | Estimate access port octets from peer counters on the v2 driver. |
+| `TPLINK_TRAFFIC_METHOD` | `uplink` | tplink | Source of the mean packet sizes. |
+| `TPLINK_TRAFFIC_WINDOW` | `300` | tplink | Rolling window in seconds. |
 | `TPLINK_HOST` | required | tplink | The switch's management address. |
 | `TPLINK_PORT` | `80` | tplink | The port of its web page (HTTP only). |
 | `TPLINK_USER` | required | tplink | Its login, usually `admin`. |
@@ -223,7 +232,7 @@ the two differ or when the code reads a variable that is not in it.
 | `TPLINK_UPLINK` | required | tplink | Port number of the uplink: its untagged VLAN and link are never changed. |
 | `TPLINK_PROTECT` | unset | tplink | Ports the agent must never change, e.g. `3,5-7`: a config that would change anything on one is refused whole (`docs/tplink.md`, "Where the agent may run"). |
 | `TPLINK_APPLY` | `0` | tplink | `1` applies the translated config; `0` only logs what differs. |
-| `TPLINK_READ_ONLY` | `0` | tplink | `1` only shows the switch: the agent asks for its login and four pages, and refuses to send anything else. The controller is offered no VLANs. |
+| `TPLINK_READ_ONLY` | `0` | tplink | `1` only shows the switch: the agent asks for its login and status pages, and refuses to send anything else. The controller is offered no VLANs. |
 | `HORACO_HOST` | required | horaco | The switch's management address. |
 | `HORACO_PORT` | `80` | horaco | The port of its web page (HTTP only). |
 | `HORACO_USER` | required | horaco | Its login, usually `admin`. |

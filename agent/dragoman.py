@@ -801,8 +801,8 @@ def main():
         from swos_full import SwosFullBackend
         ports = SwosFullBackend(STATE_DIR, mac=MAC)
     elif kind == "tplink":
-        from tplink import TplinkBackend
-        ports = TplinkBackend(STATE_DIR, mac=MAC)
+        from tplink import create_backend
+        ports = create_backend(STATE_DIR, mac=MAC)
     elif kind == "horaco":
         from horaco import HoracoBackend
         ports = HoracoBackend(STATE_DIR, mac=MAC)
